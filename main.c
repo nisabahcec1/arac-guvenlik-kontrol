@@ -34,7 +34,7 @@ int main(void) {
 
     /* 3. Kapı girişi ve geçerlilik kontrolü */
     printf("Kapı Durumu (A/K): ");
-    scanf(" %c", &kapi_durumu);   /* baştaki boşluk, önceki Enter'ı atlar */
+    scanf(" %c", &kapi_durumu);  
     if (kapi_durumu != 'A' && kapi_durumu != 'K') {
         printf("\nSONUÇ: HATA: Geçersiz kapı durumu ('%c'). Sadece 'A' veya 'K' giriniz.\n", kapi_durumu);
         return 1;
